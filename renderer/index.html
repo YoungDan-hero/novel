@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>小说阅读器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 标题栏 -->
+  <div id="titlebar">
+    <span id="title-text">小说阅读器</span>
+    <div id="titlebar-buttons">
+      <button id="btn-toolbar-toggle" title="隐藏/显示工具栏">☰</button>
+      <button id="btn-pin" title="置顶">📌</button>
+      <button id="btn-minimize" title="最小化">─</button>
+      <button id="btn-close" title="关闭">✕</button>
+    </div>
+  </div>
+
+  <!-- 文本内容区 -->
+  <div id="content">
+    <div id="placeholder">
+      <p>拖拽 .txt 文件到此处</p>
+      <p>或点击下方按钮打开</p>
+    </div>
+    <div id="text-display" style="display:none;"></div>
+  </div>
+
+  <!-- 底部工具栏 -->
+  <div id="toolbar">
+    <button id="btn-open">打开文件</button>
+    <div class="toolbar-group">
+      <label>字号</label>
+      <button id="btn-font-down">A-</button>
+      <span id="font-size-display">16</span>
+      <button id="btn-font-up">A+</button>
+    </div>
+    <div class="toolbar-group">
+      <label>透明度</label>
+      <input type="range" id="opacity-slider" min="30" max="100" value="100">
+    </div>
+    <span id="file-name"></span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
